@@ -1,0 +1,3 @@
+git clone https://github.com/josmar15peredo/Laboratorio-4.git
+git pull
+git checkout -b desarrollo-1 
