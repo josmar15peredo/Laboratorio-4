@@ -10,6 +10,11 @@ public class Primo {
             }
         }
 
+
+
+
+        
+
         if(esPrimo) {
             System.out.println("Es primo");
         } else {
